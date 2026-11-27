@@ -183,7 +183,7 @@ export default function Home() {
                     company="UBC Faculty of Medicine"
                     role="AI Strategy Consultant | Internship"
                     link="https://www.med.ubc.ca/"
-                    date="Jan - Present"
+                    date="Aug - Present"
                   />
                 </div>
               </div>
